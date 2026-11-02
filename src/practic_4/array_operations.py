@@ -10,3 +10,10 @@ def sum_rows_and_cols(arr):
     col_sums = np.sum(arr, axis=0)
     print(f"Сумма строк: {row_sums}")
     print(f"Сумма столбцов: {col_sums}")
+
+
+def print_diagonals(arr):
+    main_diag = np.diag(arr)
+    sec_diag = np.diag(np.fliplr(arr))
+    print("Главная диагональ:", main_diag)
+    print("Побочная диагональ:", sec_diag)
