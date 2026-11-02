@@ -17,3 +17,11 @@ def print_diagonals(arr):
     sec_diag = np.diag(np.fliplr(arr))
     print("Главная диагональ:", main_diag)
     print("Побочная диагональ:", sec_diag)
+
+
+def count_positives_above_main_diag(arr):
+    upper_elements = arr[np.triu_indices_from(arr, k=1)]
+    result = np.sum(upper_elements > 0)
+    print(
+        f"Количество положительных элементов массива, расположенных выше главной диагонали: {result}"
+    )
