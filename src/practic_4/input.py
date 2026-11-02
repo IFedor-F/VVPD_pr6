@@ -51,6 +51,3 @@ def create_array() -> np.ndarray:
         array = fill_array(size)
         if array is not None:
             return array
-
-
-print(create_array())
