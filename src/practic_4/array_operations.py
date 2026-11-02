@@ -25,3 +25,11 @@ def count_positives_above_main_diag(arr):
     print(
         f"Количество положительных элементов массива, расположенных выше главной диагонали: {result}"
     )
+
+
+def row_with_max_average(arr):
+    row_means = np.mean(arr, axis=1)
+    print(
+        "Номер строки, в которой среднеарифмитическое значение ее "
+        f"элементов имеет максимальное значение: {np.argmax(row_means)}"
+    )
