@@ -33,3 +33,13 @@ def row_with_max_average(arr):
         "Номер строки, в которой среднеарифмитическое значение ее "
         f"элементов имеет максимальное значение: {np.argmax(row_means)}"
     )
+
+
+def sum_positives_in_nonzero_rows(arr):
+    no_zeros_mask = np.all(arr != 0, axis=1)
+    valid_rows = arr[no_zeros_mask]
+    result = np.sum(valid_rows[valid_rows > 0])
+    print(
+        "Сумма положительных элементов двумерного массива, которые стоят в строках,"
+        f"не содержащих нулевых элементов: {result}"
+    )
